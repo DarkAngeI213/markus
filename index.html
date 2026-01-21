@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markus RP Wiki</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons (using Lucide via CDN for static file) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Page Loader -->
+    <div id="loader" class="page-loader">
+        <div class="loader-content">
+            <h1 class="loader-title">MARKUS<span class="pink">RP</span></h1>
+            <div class="loading-bar">
+                <div class="bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-logo">
+                <span class="logo-text">FWiki</span>
+            </div>
+
+            <div class="sidebar-links">
+                <a href="#" class="nav-item active"><i data-lucide="home"></i></a>
+                <a href="#" class="nav-item"><i data-lucide="layout-grid"></i></a>
+                <a href="#" class="nav-item"><i data-lucide="map"></i></a>
+                <a href="#" class="nav-item"><i data-lucide="monitor"></i></a>
+                <a href="#" class="nav-item"><i data-lucide="users"></i></a>
+                <a href="#" class="nav-item"><i data-lucide="box"></i></a>
+            </div>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item"><i data-lucide="settings"></i></a>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <div class="monitoring-label">
+                    Мониторинг онлайна <span class="arrow">↗</span>
+                </div>
+
+                <div class="server-list">
+                    <div class="server-stat">
+                        <span class="server-icon">🌲</span>
+                        <div class="server-info">
+                            <span class="server-name">Portland</span>
+                            <span class="server-count"><span class="status-dot"></span> 4 973</span>
+                        </div>
+                    </div>
+
+                    <div class="server-stat">
+                        <span class="server-icon">🦅</span>
+                        <div class="server-info">
+                            <span class="server-name">Phoenix</span>
+                            <span class="server-count"><span class="status-dot"></span> 4 081</span>
+                        </div>
+                    </div>
+
+                    <div class="server-stat">
+                        <span class="server-icon">🏔️</span>
+                        <div class="server-info">
+                            <span class="server-name">Denver</span>
+                            <span class="server-count"><span class="status-dot"></span> 3 926</span>
+                        </div>
+                    </div>
+
+                    <div class="server-stat">
+                        <span class="server-icon">🗼</span>
+                        <div class="server-info">
+                            <span class="server-name">Seattle</span>
+                            <span class="server-count"><span class="status-dot"></span> 2 467</span>
+                        </div>
+                    </div>
+
+                    <div class="server-stat">
+                        <span class="server-icon">🏛️</span>
+                        <div class="server-info">
+                            <span class="server-name">Atlanta</span>
+                            <span class="server-count"><span class="status-dot"></span> 1 757</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="hero-logo">
+                    <h1 class="markus-title">*Markus<span class="wiki-highlight">Wiki</span></h1>
+                </div>
+
+                <p class="hero-subtitle">Самый удобный информационный ресурс о проекте MARKUS RP</p>
+
+                <div class="search-container">
+                    <div class="search-box">
+                        <i data-lucide="search" class="search-icon"></i>
+                        <input type="text" placeholder="Поиск по статье или разделу" class="search-input">
+                    </div>
+
+                    <div class="manual-search-hint">
+                        Не нашлось? Попробуйте найти <a href="#" class="manual-link">вручную</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature Grid -->
+            <div class="feature-grid">
+                <!-- Card 1 -->
+                <div class="feature-card">
+                    <div class="card-header">
+                        <div class="badges">
+                            <span class="badge badge-rec">Рекомендуем</span>
+                        </div>
+                        <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-text">
+                            <h3>Multi bot</h3>
+                            <p>Лучший бот для дискорд серверов по Markus RP</p>
+                        </div>
+                        <i data-lucide="bot" class="card-bg-icon"></i>
+                    </div>
+                </div>
+
+                <!-- Card 2 - Interactive Map Trigger -->
+                <div class="feature-card" onclick="openMap()">
+                    <div class="card-header">
+                        <div class="badges">
+                            <span class="badge badge-new">Новое</span>
+                        </div>
+                        <i data-lucide="map-pin" class="arrow-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-text">
+                            <h3>Интерактивная карта</h3>
+                            <p>Нажмите, чтобы открыть карту штата</p>
+                        </div>
+                        <img src="map_icon.png" alt="Map" class="card-bg-img">
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card">
+                    <div class="card-header">
+                        <div class="badges">
+                            <span class="badge badge-rec">Рекомендуем</span>
+                        </div>
+                        <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-text">
+                            <h3>Таймеры тайников</h3>
+                            <p>Время обновления, список предметов и карта</p>
+                        </div>
+                        <i data-lucide="package" class="card-bg-icon"></i>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="feature-card">
+                    <div class="card-header">
+                        <div class="badges">
+                            <span class="badge badge-rec">Рекомендуем</span>
+                        </div>
+                        <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-text">
+                            <h3>Таблица заданий Пропуска</h3>
+                            <p>Поможет вам с выполнением заданий</p>
+                        </div>
+                        <i data-lucide="file-text" class="card-bg-icon"></i>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="feature-card">
+                    <div class="card-header">
+                        <div class="badges">
+                            <span class="badge badge-new">Новое</span>
+                        </div>
+                        <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-text">
+                            <h3>Калькулятор прибыли</h3>
+                            <p>Нужен для подсчёта прибыли, расходов, имущества, сделок</p>
+                        </div>
+                        <i data-lucide="calculator" class="card-bg-icon"></i>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Map Modal -->
+    <div id="mapModal" class="map-modal">
+        <div class="map-toolbar">
+            <span class="map-title">Интерактивная Карта</span>
+            <button class="close-map" onclick="closeMap()"><i data-lucide="x"></i></button>
+        </div>
+        <div class="map-viewport">
+            <iframe src="https://wiki.majestic-rp.ru/ru/map" class="map-iframe" id="mapFrame" allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+
+        // Map Logic
+        const modal = document.getElementById('mapModal');
+
+        function openMap() {
+            modal.classList.add('active');
+            lucide.createIcons();
+        }
+
+        function closeMap() {
+            modal.classList.remove('active');
+            // Reset iframe src to stop audio/vide or reset state if needed, though simple close is fine
+        }
+
+        // Close on escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeMap();
+        });
+    </script>
+</body>
+
+</html>
